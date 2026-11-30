@@ -1,0 +1,44 @@
+// Everything that changes from wedding to wedding lives here. Edit this file; the pages are built from it.
+// Dates and times are written in the wedding's own time (Malaysia, UTC+8), whatever time zone the visitor is in.
+window.CARD = {
+  partnerOne: "Ahmad Shamil",
+  partnerTwo: "Nur Syazwani",
+  date: "2027-01-23T11:00:00",
+  utcOffsetHours: 8,                    // Malaysia time, used for the countdown and the calendar file
+  timeZoneId: "Asia/Kuala_Lumpur",      // the same zone by name, for the Google Calendar button
+
+  hosts: "Ahmad Shamsul Bin Myeor  &  Rohana Binti Rasid",
+  partnerOneParentage: "Bin Ahmad Shamsul",
+  partnerTwoParentage: "Binti Yusri",
+
+  verse: "...dan dijadikanNya di antara kamu (suami isteri) perasaan kasih sayang dan belas kasihan.",
+  verseSource: "Surah Ar-Ruum (30:21)",
+  prayer: "Berkatilah majlis perkahwinan mereka. Satukanlah hati kedua mempelai ini seperti mana Engkau satukan hati Adam & Hawa dan seperti Engkau satukan hati Muhammad S.A.W & Siti Khadijah. Semoga Allah S.W.T memberkati mereka serta menghimpunkan mereka kebaikan dan keberkatan didunia dan diakhirat.",
+
+  programme: [
+    { time: "11:00 AM", title: "Ketibaan Tetamu" },
+    { time: "12:00 PM", title: "Ketibaan Pengantin" },
+    { time: "4:00 PM", title: "Majlis Bersurai" },
+  ],
+
+  event: {
+    name: "Majlis Perkahwinan",
+    startsAt: "2027-01-23T11:00:00",
+    endsAt: "2027-01-23T16:00:00",
+    venue: "",                          // optional: a name shown above the address; empty = only the address is shown
+    address: "No 1, Jalan 10, Taman Saujana Jaya, 34000 Taiping, Perak",
+    mapUrl: "",                         // optional: paste a Google Maps share link to use it for the Google Maps button
+  },
+
+  // Numbers may be written the Malaysian way (019...) or in full (+6019...); the WhatsApp link needs the country code.
+  countryCode: "60",
+  contacts: [
+    { name: "Shamsul", role: "Bapa Pengantin", phone: "0195507900" },    // empty phone = shown greyed out
+    { name: "Rohana", role: "Ibu Pengantin", phone: "0195506600" },
+    { name: "Shamil", role: "Pengantin Lelaki", phone: "0195001806" },
+  ],
+
+  // RSVP: paste the link of your Google Form here. Empty = guests see "will be shared soon".
+  rsvpFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSe39khrHQXMd1h1f0YVc4svfQ0nmGU8H9Uu2C8UuZSeNS2sww/viewform",
+  rsvpDeadline: "2027-01-10",
+};

@@ -1,0 +1,7 @@
+.vs/
+*.user
+Thumbs.db
+.DS_Store
+
+# the original song file; the site uses its copy in site/
+Song/
