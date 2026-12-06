@@ -4,6 +4,8 @@ window.CARD = {
   partnerOne: "Ahmad Shamil",
   partnerTwo: "Nur Syazwani",
   date: "2027-01-23T11:00:00",
+  hijriDate: "15.08.1448H",        // shown above the date on the cover
+  hijriLong: "15 Syaaban 1448H",   // shown above the date on the details page
   utcOffsetHours: 8,                    // Malaysia time, used for the countdown and the calendar file
   timeZoneId: "Asia/Kuala_Lumpur",      // the same zone by name, for the Google Calendar button
 
